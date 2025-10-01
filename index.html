@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leads Tracker App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 Leads Tracker</h1>
+            <p>Gérez vos prospects efficacement</p>
+        </header>
+        
+        <main>
+            <div class="input-section">
+                <input type="text" id="leadInput" placeholder="Entrez le nom du lead...">
+                <button id="addLeadBtn">Ajouter Lead</button>
+            </div>
+            
+            <div class="stats-section">
+                <div class="stat-card">
+                    <h3>Total Leads</h3>
+                    <span id="totalLeads">0</span>
+                </div>
+                <div class="stat-card">
+                    <h3>Leads Aujourd'hui</h3>
+                    <span id="todayLeads">0</span>
+                </div>
+            </div>
+            
+            <div class="leads-section">
+                <h2>Mes Leads</h2>
+                <div class="filter-section">
+                    <input type="text" id="searchInput" placeholder="Rechercher un lead...">
+                    <select id="statusFilter">
+                        <option value="all">Tous les statuts</option>
+                        <option value="nouveau">Nouveau</option>
+                        <option value="contacte">Contacté</option>
+                        <option value="interesse">Intéressé</option>
+                        <option value="convertis">Converti</option>
+                    </select>
+                </div>
+                <ul id="leadsList" class="leads-list">
+                    <!-- Les leads seront ajoutés dynamiquement ici -->
+                </ul>
+            </div>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
